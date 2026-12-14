@@ -1,4 +1,7 @@
 
+
+
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -857,6 +860,38 @@ footer p {
 .prep-card ul { margin: 12px 0 0; padding-left: 19px; font-size: 14px; color: var(--muted); }
 .prep-card li { margin: 5px 0; }
 @media (max-width: 767px) { .hero h1 { overflow-wrap: break-word; } .survey-link { white-space: normal; } }
+
+/* 강조 컬러: 기존 레이아웃과 연한 카드 배경은 유지 */
+:root {
+  --ink: #22352B;
+  --muted: #4E5D53;
+  --accent: #176044;
+  --strong-green: #17583D;
+  --deep-green: #123E2D;
+  --dark: #143F2E;
+  --line: #CBD9CD;
+}
+.eyebrow { background: var(--strong-green); color: #FFFFFF; }
+.hero h1 .hero-highlight { color: var(--strong-green); }
+.kicker, .resource-label { color: var(--accent); }
+nav a:hover { background: var(--strong-green); color: #FFFFFF; }
+nav a[href="#prepare"] { border-color: #8DAE95; color: var(--strong-green); font-weight: 650; }
+nav a[href="#prepare"]:hover { color: #FFFFFF; }
+.prep-number { background: var(--strong-green); }
+#prepare .prep-card.soft { background: #EDF5EB; border-color: #9DB9A2; }
+#prepare .prep-card.soft h3 { color: var(--strong-green); }
+.prep-note { margin-top: 24px; padding: 24px 28px; border-radius: 18px; background: var(--deep-green); color: #FFFFFF; }
+.prep-note strong { color: #FFFFFF; font-size: 16px; font-weight: 700; }
+.prep-note p { color: #E5F0E7; font-size: 13px; margin: 8px 0 0; }
+.course-no { color: var(--accent); font-weight: 750; }
+.course-time { color: var(--accent); font-weight: 600; }
+.primary-button:not(.link-pending), .survey-link:not(.link-pending) { background: var(--strong-green); color: #FFFFFF; border: 0; }
+.primary-button:not(.link-pending):hover, .survey-link:not(.link-pending):hover { background: var(--deep-green); color: #FFFFFF; }
+.survey-panel { background: #EDF5EB; border-color: #AAC2AD; }
+.link-pending { color: var(--muted); background: #F7F9F1; border: 1px solid var(--line); }
+footer { background: var(--deep-green); }
+@media (max-width: 767px) { .prep-note { padding: 22px 24px; } }
+
 </style>
 </head>
 <body>
@@ -868,7 +903,7 @@ footer p {
   <!-- 메인 제목 -->
   <section class="hero">
     <span class="eyebrow">Saltlux · 공개교육</span>
-    <h1>아직도 복붙하세요?<br>ChatGPT Work로 반복 업무 탈출</h1>
+    <h1>아직도 복붙하세요?<br><span class="hero-highlight">ChatGPT Work로 반복 업무 탈출</span></h1>
     <p class="hero-subtitle">자료 정리부터 보고서 작성, 나만의 업무 스킬까지</p>
     <div class="pills">
       <span>2026년 12월 16일 (수)</span>
